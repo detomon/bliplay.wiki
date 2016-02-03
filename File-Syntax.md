@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **File Syntax**
 
-Generally, multiple spaces and tabs are ignore.
+This describes the file syntax used for `.blip` files. Generally, multiple spaces and tabs are ignore.
 
 ## Commands
 
@@ -64,7 +64,7 @@ are hierarchically below the group command. Groups can be nested.
 
 ## Strings
 
-If an arguments contains spaces, or a control character like `:`, `;`, `[`,
+If an argument contains spaces, or a control character like `:`, `;`, `[`,
 `]`, `!` or `%`, the argument must be enclosed in double quotes `"..."`.
 Even a command name may be enclosed in quotes. Strings can contain line breaks.
 
