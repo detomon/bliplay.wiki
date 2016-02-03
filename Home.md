@@ -2,5 +2,5 @@
 
 ## Resources
 
-* [[General File Syntax|Syntax]]
+* [[General File Syntax|File-Syntax]]
 * [[Blip File Format|Blip-Format]]
