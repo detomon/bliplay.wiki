@@ -50,7 +50,7 @@ cmd:arg; cmd  % comment at end of line
 
 ## Groups
 
-Groups enclose multiple commands within square brackets `[...]`. They have to
+Groups enclose multiple commands within square brackets `[...]`. A group has to
 contain at least one command, which is the group command. All following commands
 are hierarchically below the group command. Groups can be nested.
 
@@ -71,6 +71,10 @@ Even a command name may be enclosed in quotes. Strings can contain line breaks.
 ```blip
 % string argument
 cmd:"arg value":value
+
+% string with line break
+cmd:"string with
+linebreak"
 
 % command with spaces
 "cmd name":arg
