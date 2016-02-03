@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **File Syntax**
+
 Generally, multiple spaces and tabs are ignore.
 
 ## Commands
