@@ -3,4 +3,4 @@
 ## Resources
 
 * [[General File Syntax|Syntax]]
-* [[Blip File Syntax|Blip_Syntax]]
+* [[Blip File Syntax|Blip-Syntax]]
