@@ -28,12 +28,13 @@ z+4iYdt1tL9ZYmYXbPh5e1zhY0aRwhafRSQb5kmDpsxQ/+AUH3sjgr7jFQxRUkskJLkjC8/QGfLZcjJw
 The following bit formats are available:
 
 | Format | Interpretation |
-|-------:|----------------|
+|--:|---|
 |    `1` | 1 bit |
-|    `2` | 2 bits         |
-|    `4` | 4 bits         |
-|   `8s` | 8 bits signed  |
+|    `2` | 2 bits |
+|    `4` | 4 bits |
+|   `8s` | 8 bits signed |
 |   `8u` | 8 bits unsigned |
-|   `16` | 16 bits signed |
+|   `16b` | 16 bits signed; big endian |
+|   `16l` | 16 bits signed; little endian |
 
 **The number of channels must be 1 or 2. Sample with with more than 2 channels will generate an error.**
