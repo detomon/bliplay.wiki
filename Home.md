@@ -4,5 +4,7 @@ See the [examples](/detomon/bliplay/tree/master/bliplay/examples) directory or r
 
 ## Resources
 
-* [[General File Syntax|File-Syntax]]
 * [[Blip File Syntax|Blip Syntax]]
+* [[Instruments]]
+* [[Samples]]
+* [[Loading Samples]]
