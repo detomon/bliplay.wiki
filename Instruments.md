@@ -5,7 +5,7 @@ This is an instrument definition with a pitch sequence:
 ```blip
 % define instrument "minchord"
 [instr:minchord
-	% define pitch envelope
+	% define pitch sequence
 	a:1200:<:0:300:700:>:-1200
 ]
 ```
