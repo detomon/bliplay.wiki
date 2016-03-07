@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Blip Format**
+> [Wiki](Home) ▸ **Play**
 
 ...
 
