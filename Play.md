@@ -23,7 +23,7 @@ r
 
 ## Grouping Commands
 
-Group of commands (patterns) which are reused multiple times can be grouped with command group:
+Group of commands (patterns) which are reused multiple times can be enclosed in groups:
 
 ```blip
 % define a command group in slot 10
