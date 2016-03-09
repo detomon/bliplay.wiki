@@ -24,7 +24,7 @@ cmd:arg; cmd arg
 ```
 
 An argument list can be separated into multiple lines for better readability.
-For this, the last argument on the line terminated by a colon:
+For this, the last argument on the line is terminated by a colon:
 
 ```blip
 % arguments on multiple lines
@@ -36,6 +36,8 @@ cmd arg1:arg2 arg3 arg4:
 
 arg5 arg6:arg7
 ```
+
+> **Beware!** It can accidentally happen to forget removing a terminating colon `:` on a line. This will wrongly interpret the following command as arguments.
 
 ## Comments
 
