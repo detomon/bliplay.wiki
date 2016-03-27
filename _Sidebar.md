@@ -1,0 +1,6 @@
+[[Home]]  
+[[Playing Notes|Play]]  
+[[Tracks]]  
+[[Instruments]]  
+[[Waveforms]]  
+[[Samples]]  
