@@ -47,7 +47,3 @@ a:c#2;s:3;r;s:1
 ```
 
 Playing a group behaves like a function call. When the group is finished, the command after the call is executed. Within a group, other groups may be called as well. The slot number of a group definition ranges from `0` to `255`. The number used can be any number in that range.
-
----
-
-*For a general description of the file syntax see: [[General File Syntax|File-Syntax]].*
