@@ -68,3 +68,5 @@ The following bit formats are available:
 |   `8u` | 8 bits unsigned |
 |   `16b` | 16 bits signed; big endian |
 |   `16l` | 16 bits signed; little endian |
+
+> **Where do I even get samples with such low bitrate?** That's a good question. I'm planning to implement a conversion feature for the bliplay program.
