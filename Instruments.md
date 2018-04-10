@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Instruments**
+
 An instrument controls basic waveform attributes and is a collection of sequences and envelopes which are triggered when a note is played. Instruments are not bound to any specific waveform and can be used for [samples](Samples) as well.
 
 This is an instrument definition with a pitch sequence:

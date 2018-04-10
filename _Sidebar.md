@@ -1,6 +1,10 @@
-[[Home]]  
-[[Playing Notes|Play]]  
-[[Tracks]]  
-[[Instruments]]  
-[[Waveforms]]  
-[[Samples]]  
+[Home](Home)  
+[Structure](Structure)  
+[Notes](Notes)  
+[Effects](Effects)  
+[Commands](Commands)  
+[Groups](Groups)  
+[Tracks](Tracks)  
+[Instruments](Instruments)  
+[Waveforms](Waveforms)  
+[Samples](Samples)  

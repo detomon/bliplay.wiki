@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Samples**
+
 ## Loading Samples
 
 Samples are defined at the beginning of the file. The most convenient way is to store them as `.wav` files. The only supported format (but mostly used) is PCM. Both 8 or 16 bit versions are supported.
