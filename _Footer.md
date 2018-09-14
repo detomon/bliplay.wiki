@@ -1,1 +1,1 @@
-Use the interactive [BlipKit player](https://play.blipkit.audio)
+Use the [interactive player](https://detomon.github.io/bliplay-wasm/) to test your code!
