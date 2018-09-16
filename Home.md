@@ -16,4 +16,4 @@ Render audio to a WAVE file:
 bliplay -o file.wav file.blip
 ```
 
-Alternatively, you can use the [web editor](https://detomon.github.io/bliplay-wasm) to run your code.
+Alternatively, you can use the [web editor](https://detomon.github.io/bliplay-wasm/) to run your code.
