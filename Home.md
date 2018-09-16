@@ -1,6 +1,6 @@
 **bliplay** is a console program, which plays and renders `.blip` sound files. It uses [SDL](https://www.libsdl.org) to output sound, but SDL support can be disabled when compiling.
 
-See the [file syntax](File-Syntax) or the [examples](/detomon/bliplay/tree/master/bliplay/examples) directory for file examples.
+Check out the [syntax description](/detomon/bliplay/blob/master/SYNTAX.md). Some example files are located in [examples](/detomon/bliplay/tree/master/bliplay/examples).
 
 ## Usage
 
@@ -15,3 +15,5 @@ Render audio to a WAVE file:
 ```sh
 bliplay -o file.wav file.blip
 ```
+
+Alternatively, you can use the [web editor](https://detomon.github.io/bliplay-wasm) to run your code.
