@@ -1,6 +1,6 @@
 **bliplay** is a console program, which plays and renders `.blip` sound files. It uses [SDL](https://www.libsdl.org) to output sound, but SDL support can be disabled when compiling.
 
-Check out the [syntax description](/detomon/bliplay/blob/master/SYNTAX.md). Some example files are located in [examples](/detomon/bliplay/tree/master/bliplay/examples).
+Check out the [syntax description](https://github.com/detomon/bliplay/blob/master/SYNTAX.md). Some example files are located in [examples](https://github.com/detomon/bliplay/tree/master/examples).
 
 ## Usage
 
